@@ -1,0 +1,185 @@
+<nav class="reveal">
+  <a class="logo" href="/"><i></i>ALOK</a>
+  <div class="links"><a href="#work">Work</a><a href="/projects">All projects</a><a href="#about">About</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div>
+  </nav>
+
+<section id="top" class="top">
+<canvas id="scene" aria-label="Interactive 3D chip"></canvas>
+<div class="vignette"></div>
+<div class="overlays">
+<svg id="leaders"></svg>
+<div class="callout reveal" data-i="0"><b>01</b>Web Dev</div>
+<div class="callout reveal" data-i="1"><b>02</b>Systems</div>
+<div class="callout reveal" data-i="2"><b>03</b>AI / ML</div>
+</div>
+
+<main class="hero">
+__NOW__
+
+  <section class="intro">
+    <p class="eyebrow reveal">Portfolio — 2026</p>
+    <h1 class="reveal">Alok<span class="dot">.</span></h1>
+    <p class="role reveal">Full-stack developer.<em>B.Tech · 2nd year</em></p>
+  </section>
+
+  <section class="pitch">
+    <p class="reveal">I build across the stack — <strong>web apps, systems code and AI/ML</strong>. Five years of writing code, many projects shipped, more on the way.</p>
+    <div class="ctas reveal">
+      <a class="btn primary" href="#work">See my work →</a>
+      <a class="btn ghost" href="#contact">Say hello</a>
+    </div>
+  </section>
+
+  <div class="bar reveal">
+    <div class="stats">
+      <div><span>05 yrs</span>Coding</div>
+      <div><span>3</span>Domains</div>
+    </div>
+    <div class="hint"><i></i>Move · Drag · Click the chip</div>
+    <div class="scroll">Scroll</div>
+  </div>
+</main>
+</section>
+
+<section id="work" class="lib">
+  <!-- Edit your projects here: title, text, colour and each project's own video files. -->
+  <script type="application/json" id="projects-data">__PROJECTS_JSON__</script>
+  <!-- background video: swap src for your own clip (kept very dark & faint) -->
+  <video class="bgv" src="/media/bg.mp4" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
+  <canvas class="veins" aria-hidden="true"></canvas>
+  <div class="room">
+    <div class="window"></div><div class="beam"></div>
+
+    <div class="lib-bar">
+      <div class="who"><i>A</i><div><b>Alok</b><span>Project library</span></div></div>
+      <div class="filters">
+        <button class="on" data-f="all">All</button><button data-f="ai">AI / ML</button><button data-f="web">Web</button><button data-f="sys">Systems</button>
+      </div>
+      <div class="clock"><b>--:--</b><span>&nbsp;</span></div>
+    </div>
+
+    <div class="feature">
+      <div class="k">The work, shelved</div>
+      <h2>Pick a<br>project</h2>
+      <p>Every spine is something I built. Pull one off the shelf to watch it run.</p>
+    </div>
+
+    <div class="info">
+      <div class="k"></div><h2></h2><p></p><div class="tags"></div><div class="plinks"></div>
+      <div class="keys">Esc to close · ← → to browse</div>
+    </div>
+
+    <div class="backdrop"></div>
+
+    <div class="shelf"><div class="shelf-in">
+      <div class="glowline"></div>
+      <div class="books"></div>
+      <div class="plank"></div>
+    </div></div>
+    <div class="tip"><b></b><span></span><em>Click to open</em></div>
+
+    <div class="cabinet"><div class="cab-in">
+      <div class="tv"><div class="scr"><video muted loop playsinline preload="none"></video><div class="static">No signal</div></div><i class="led"></i></div>
+    </div></div>
+
+    <div class="player paused">
+      <div class="row"><img alt=""><div class="pt"><b></b><span></span></div></div>
+      <div class="ctl">
+        <button data-a="prev" aria-label="Previous project"><svg class="" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M6 5h2v14H6zM20 5v14L9 12z"/></svg></button>
+        <button data-a="play" aria-label="Play or pause"><svg class="i-pause" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg><svg class="i-play" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg></button>
+        <button data-a="next" aria-label="Next project"><svg class="" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M16 5h2v14h-2zM4 5v14l11-7z"/></svg></button>
+        <button data-a="mute" aria-label="Mute or unmute"><svg class="i-on" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4zM16 8.5a4 4 0 010 7M18.5 6a7.5 7.5 0 010 12" stroke="currentColor" stroke-width="1.6" fill="none"/><path d="M4 9h4l5-4v14l-5-4H4z"/></svg><svg class="i-off" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16 9l5 6M21 9l-5 6" stroke="currentColor" stroke-width="1.8"/></svg></button>
+      </div>
+      <div class="pbar"><div><i></i></div></div>
+      <div class="ptime">0:00 / 0:00</div>
+    </div>
+
+    <div class="hintline">Hover a spine · click to pull it off the shelf</div>
+  </div>
+</section>
+<section id="about" class="about">
+  <div class="about-stage">
+    <div class="whiteout"></div>
+    <div class="about-inner">
+    <div class="giant" aria-hidden="true">ALOK</div>
+    <div class="about-title"><div class="k">About me</div><h2>Alok</h2><div class="rule"></div></div>
+    <!-- photos: img/a1..a4.jpg -->
+    <p class="intro-text">I'm Alok <span class="pic"><img src="/img/a3.jpg" alt=""></span>, a second-year B.Tech student who has been writing code for <em>five years</em> <span class="pic"><img src="/img/a2.jpg" alt=""></span>. I build for the web, dig into systems programming <span class="pic"><img src="/img/a1.jpg" alt=""></span> and train models in AI/ML <span class="pic"><img src="/img/a4.jpg" alt=""></span>. Away from the editor, I'm pulled toward physics, quantum mechanics and the math that holds it all together.</p>
+    <div class="about-foot"><span>Web · Systems · AI / ML</span><span>B.Tech · Year 02</span></div>
+    </div>
+  </div>
+</section>
+<section id="reviews" class="reviews">
+  <div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>
+  <div class="field">
+    <div class="rv-head">
+      <div class="k">Kind words</div>
+      <h2>Clients<br>say<i>.</i></h2>
+      <p>Hover a card to pull it close.</p>
+      <small>Sample reviews · swap in real ones</small>
+    </div>
+      <div class="rv c-note" style="--x:80%;--y:2%" data-d=".8"><div class="fl"><div class="card"><p class="hand">He just <u>gets it</u>. Explained every step, never made me feel lost.<svg class="mark" viewBox="0 0 220 20" preserveAspectRatio="none"><path d="M3 14 C 50 4, 120 18, 217 7"/></svg></p><span class="sig">— Meera J., boutique owner</span></div></div></div>
+      <div class="rv c-post" style="--x:80%;--y:70%" data-d=".7"><div class="fl"><div class="card"><div class="ph"><span class="av">AP</span><div><b>Arjun P.</b><span>@arjunbuilds · 2h</span></div></div><p>hired alok for our launch page. shipped early, looks unreal. 10/10 would recommend</p><div class="acts"><span class="like"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M12 21s-7.5-4.6-9.5-9.2C1 8.2 3.4 5 6.6 5c2 0 3.6 1.1 4.4 2.6C11.8 6.1 13.4 5 15.4 5 18.6 5 21 8.2 19.5 11.8 17.5 16.4 12 21 12 21z"/></svg><span class="roll"><i>248</i><i>249</i></span></span><span>18 reposts</span></div><span class="burst"><b></b><b></b><b></b><b></b><b></b><b></b></span></div></div></div>
+      <div class="rv c-badge" style="--x:17%;--y:27%" data-d=".36"><div class="fl"><div class="card"><span class="strap"></span><div class="idc"><span class="hole"></span><div class="holo"></div><span class="lbl">Verified client</span><b>Sana K.</b><span class="role">Operations manager</span><p>Our booking system finally runs itself.</p><span class="stars"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.7 7-6.3-3.9-6.3 3.9 1.7-7L2 9.2l7.1-.6z" fill="currentColor"/></svg><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.7 7-6.3-3.9-6.3 3.9 1.7-7L2 9.2l7.1-.6z" fill="currentColor"/></svg><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.7 7-6.3-3.9-6.3 3.9 1.7-7L2 9.2l7.1-.6z" fill="currentColor"/></svg><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.7 7-6.3-3.9-6.3 3.9 1.7-7L2 9.2l7.1-.6z" fill="currentColor"/></svg><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.7 7-6.3-3.9-6.3 3.9 1.7-7L2 9.2l7.1-.6z" fill="currentColor"/></svg></span></div></div></div></div>
+      <div class="rv c-dial" style="--x:2%;--y:33%" data-d=".55"><div class="fl"><div class="card"><div class="gauge"><svg viewBox="0 0 120 70"><path class="trk" d="M10 64 A50 50 0 0 1 110 64"/><path class="val" d="M10 64 A50 50 0 0 1 110 64"/></svg><span class="needle"></span><b class="score">7</b><small>/10</small></div><p>Satisfaction score after launch. Maxed out.</p><span class="cap2">Vikram D. · Founder</span></div></div></div>
+      <div class="rv c-ticket" style="--x:56%;--y:86%" data-d=".6"><div class="fl"><div class="card"><div class="tk-main"><span class="lbl">Admit one</span><b>Launch night</b><p>Our event site handled launch day without a single hiccup.</p><span class="cap2">Tara L. · Event organiser</span></div><div class="tk-stub"><span>No. 0012</span><b>A-02</b></div></div></div></div>
+      <div class="rv c-glass" style="--x:3%;--y:6%" data-d=".95"><div class="fl"><div class="card"><span class="stars"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.7 7-6.3-3.9-6.3 3.9 1.7-7L2 9.2l7.1-.6z" fill="currentColor"/></svg><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.7 7-6.3-3.9-6.3 3.9 1.7-7L2 9.2l7.1-.6z" fill="currentColor"/></svg><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.7 7-6.3-3.9-6.3 3.9 1.7-7L2 9.2l7.1-.6z" fill="currentColor"/></svg><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.7 7-6.3-3.9-6.3 3.9 1.7-7L2 9.2l7.1-.6z" fill="currentColor"/></svg><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.7 7-6.3-3.9-6.3 3.9 1.7-7L2 9.2l7.1-.6z" fill="currentColor"/></svg></span><q style="margin-top:12px">Alok turned a rough idea into a working app in two weeks. Fast, clear and calm the whole way.</q><div class="by"><span class="av">AM</span><div><b>Aarav M.</b><span>Startup founder</span></div></div></div></div></div>
+      <div class="rv c-sticker" style="--x:56%;--y:4%" data-d=".62"><div class="fl"><div class="card"><span class="stk s1">10/10</span><span class="stk s2">would hire again</span><span class="stk s3"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.7 7-6.3-3.9-6.3 3.9 1.7-7L2 9.2l7.1-.6z" fill="currentColor"/></svg></span><q>The dashboard just works. Our staff learned it in a day.</q><div class="by"><span class="av">NS</span><div><b>Neha S.</b><span>Café owner</span></div></div></div></div></div>
+      <div class="rv c-chat" style="--x:64%;--y:50%" data-d="1"><div class="fl"><div class="card"><div class="ctop"><span class="av" style="width:22px;height:22px;font-size:10px;background:#141110;color:#fff">K</span>Kabir · creator</div><div class="in">so how was working with alok?</div><div class="typing"><i></i><i></i><i></i></div><div class="out">honestly the site is insane. everyone keeps asking who built it<span class="heart">&#9829;</span></div><div class="seen">Read just now</div></div></div></div>
+      <div class="rv c-pola" style="--x:7%;--y:55%" data-d=".75"><div class="fl"><div class="card"><span class="tape"></span><div class="ph"></div><q>Clean code, clean handoff. He documented everything before we even asked.</q><div class="by"><span class="stars"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.7 7-6.3-3.9-6.3 3.9 1.7-7L2 9.2l7.1-.6z" fill="currentColor"/></svg><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.7 7-6.3-3.9-6.3 3.9 1.7-7L2 9.2l7.1-.6z" fill="currentColor"/></svg><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.7 7-6.3-3.9-6.3 3.9 1.7-7L2 9.2l7.1-.6z" fill="currentColor"/></svg><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.7 7-6.3-3.9-6.3 3.9 1.7-7L2 9.2l7.1-.6z" fill="currentColor"/></svg><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.7 7-6.3-3.9-6.3 3.9 1.7-7L2 9.2l7.1-.6z" fill="currentColor"/></svg></span><span style="margin-left:auto;font-size:12px;opacity:.7">Priya R. · Product lead</span></div></div></div></div>
+      <div class="rv c-term" style="--x:35%;--y:73%" data-d=".55"><div class="fl"><div class="card"><div class="tb"><i></i><i></i><i></i></div><pre><span class="ln"><b>$</b> review --client "D. Mehta"</span><span class="ln">  shipped ......... <span class="ok">on time</span></span><span class="ln">  critical bugs ... <span class="ok">0</span></span><span class="ln">  communication ... <span class="ok">fast</span></span><span class="ln">  vibe ............ <span class="ok">immaculate</span> <span class="cur"></span></span></pre></div></div></div>
+      <div class="rv c-mesh" style="--x:79%;--y:27%" data-d=".42"><div class="fl"><div class="card"><span class="stars"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.7 7-6.3-3.9-6.3 3.9 1.7-7L2 9.2l7.1-.6z" fill="currentColor"/></svg><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.7 7-6.3-3.9-6.3 3.9 1.7-7L2 9.2l7.1-.6z" fill="currentColor"/></svg><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.7 7-6.3-3.9-6.3 3.9 1.7-7L2 9.2l7.1-.6z" fill="currentColor"/></svg><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.7 7-6.3-3.9-6.3 3.9 1.7-7L2 9.2l7.1-.6z" fill="currentColor"/></svg><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.7 7-6.3-3.9-6.3 3.9 1.7-7L2 9.2l7.1-.6z" fill="currentColor"/></svg></span><q style="margin-top:12px">He explained the AI part so well that I finally understood my own product.</q><div class="by"><span class="av">IT</span><div><b>Ishaan T.</b><span>Research lead</span></div></div></div></div></div>
+      <div class="rv c-play" style="--x:30%;--y:1%" data-d=".5"><div class="fl"><div class="card"><div class="row"><div class="cover"></div><div class="t"><b>Delivered before deadline</b><span>Rohan K. · agency</span></div><span class="eqb"><i></i><i></i><i></i></span></div><div class="pb"><i></i></div><q>On repeat: quick replies, zero drama, great work.</q></div></div></div>
+  </div>
+</section>
+<div class="docpop" aria-hidden="true"><div class="card"><div class="inner"><div class="docbar"><i></i><i></i><i></i><span>about-alok.md</span></div><div class="peek">About me</div></div></div></div>
+<section id="faq" class="faq">
+  <div class="wave">
+    <div class="cursor-glow"></div>
+    <div class="faq-in">
+      <div class="faq-head">
+        <div class="k">FAQ</div>
+        <h2>Quick<br><i>answers.</i></h2>
+        <p>Hover a question to decode the answer. Still curious? Ask me directly below.</p>
+        <div class="ring"><svg viewBox="0 0 150 150"><defs><path id="ringp" d="M75,75 m-58,0 a58,58 0 1,1 116,0 a58,58 0 1,1 -116,0"/></defs><text><textPath href="#ringp">Ask me anything · Ask me anything · </textPath></text></svg></div>
+      </div>
+      <div class="qas">
+      <div class="qa" tabindex="0" data-a="Websites, web apps and dashboards, backend and systems work, and AI/ML features: from the first sketch to something live that people use."><div class="q"><span class="n">01</span><h3>What do you build?</h3><span class="plus"></span></div><div class="a"><p></p></div></div>
+      <div class="qa" tabindex="0" data-a="It depends on scope. A focused site can move quickly; a full app takes longer. You get a clear plan and timeline before any work starts."><div class="q"><span class="n">02</span><h3>How long does a project take?</h3><span class="plus"></span></div><div class="a"><p></p></div></div>
+      <div class="qa" tabindex="0" data-a="Whatever fits the job: modern JavaScript frameworks for the web, lower-level languages for systems work, and Python for AI/ML."><div class="q"><span class="n">03</span><h3>Which tech do you use?</h3><span class="plus"></span></div><div class="a"><p></p></div></div>
+      <div class="qa" tabindex="0" data-a="Yes. Everything happens online: calls, regular progress updates and a live preview link so you can watch it come together."><div class="q"><span class="n">04</span><h3>Do you work remotely?</h3><span class="plus"></span></div><div class="a"><p></p></div></div>
+      <div class="qa" tabindex="0" data-a="Yes: fixes, new features, speed-ups or a redesign. I read the code first and tell you honestly what it needs."><div class="q"><span class="n">05</span><h3>Can you help with an existing project?</h3><span class="plus"></span></div><div class="a"><p></p></div></div>
+      <div class="qa" tabindex="0" data-a="Send a message about what you want to build. I reply with questions, an approach and an estimate, and we go from there."><div class="q"><span class="n">06</span><h3>How do we get started?</h3><span class="plus"></span></div><div class="a"><p></p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer id="contact" class="foot">
+  <div class="marq"><div class="track"><span>Let's build <em>something</em><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z" fill="currentColor"/></svg></span><span>Let's build <em>something</em><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z" fill="currentColor"/></svg></span><span>Let's build <em>something</em><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z" fill="currentColor"/></svg></span><span>Let's build <em>something</em><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z" fill="currentColor"/></svg></span><span>Let's build <em>something</em><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z" fill="currentColor"/></svg></span><span>Let's build <em>something</em><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z" fill="currentColor"/></svg></span><span>Let's build <em>something</em><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z" fill="currentColor"/></svg></span><span>Let's build <em>something</em><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z" fill="currentColor"/></svg></span></div></div>
+  <div class="marq"><div class="track"><span>Web <em>·</em> Systems <em>·</em> AI / ML<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z" fill="currentColor"/></svg></span><span>Web <em>·</em> Systems <em>·</em> AI / ML<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z" fill="currentColor"/></svg></span><span>Web <em>·</em> Systems <em>·</em> AI / ML<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z" fill="currentColor"/></svg></span><span>Web <em>·</em> Systems <em>·</em> AI / ML<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z" fill="currentColor"/></svg></span><span>Web <em>·</em> Systems <em>·</em> AI / ML<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z" fill="currentColor"/></svg></span><span>Web <em>·</em> Systems <em>·</em> AI / ML<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z" fill="currentColor"/></svg></span><span>Web <em>·</em> Systems <em>·</em> AI / ML<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z" fill="currentColor"/></svg></span><span>Web <em>·</em> Systems <em>·</em> AI / ML<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z" fill="currentColor"/></svg></span></div></div>
+  <div class="foot-mid">
+    <div class="cta">
+      <div class="k">Have an idea?</div>
+      <h2>Let's make it<br><i>real.</i></h2>
+      <!-- put your real email address in the href -->
+      <a class="magnet" href="mailto:hello@example.com"><span>Start a project →</span></a>
+    </div>
+    <div class="cols">
+      <div><h4>Navigate</h4><a href="#work">Work</a><a href="#about">About</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a></div>
+      <div><h4>Elsewhere</h4><a href="#">GitHub</a><a href="#">LinkedIn</a><a href="#">X / Twitter</a><a href="#">Instagram</a></div>
+      <div><h4>Status</h4><p class="live">Open to freelance work</p><p>Local time <span class="fclock">--:--</span></p></div>
+      <div><h4>Back up</h4><a class="badge-top" href="#top" data-top aria-label="Back to top"><svg viewBox="0 0 150 150"><defs><path id="ringt" d="M75,75 m-58,0 a58,58 0 1,1 116,0 a58,58 0 1,1 -116,0"/></defs><text><textPath href="#ringt">Back to top · Back to top · </textPath></text></svg></a></div>
+    </div>
+  </div>
+  <div class="wordmark" aria-hidden="true"><span>A</span><span>L</span><span>O</span><span>K</span></div>
+  <div class="legal"><span>© 2026 Alok</span><span>Designed &amp; built by Alok</span><a href="#top" data-top>Back to top ↑</a></div>
+</footer>
+
+<div class="vcursor"><em></em></div>
+<div class="grain"></div>
+
+
+
+
+<div id="err" style="position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:9;max-width:420px;display:none;font:12px/1.5 'JetBrains Mono',monospace;color:#ff8a80;background:rgba(20,0,0,.85);border:1px solid rgba(255,60,45,.4);padding:14px 16px;border-radius:8px;white-space:pre-wrap"></div>
